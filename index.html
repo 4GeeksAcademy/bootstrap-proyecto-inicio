@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+</head>
+
+<body>
+    <!-- ✅ navbar icono de instagram-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-1" href="#">
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+
+            <!-- ✅ Bootstrap 5 usa data-bs-toggle y data-bs-target (NO data-toggle/data-target) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item active">
+                        <!-- Button trigger modal -->
+                        <button type="button" class="btn btn-success" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal">
+                            Create new Post
+                        </button>
+
+                        <!-- Modal -->
+                        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="exampleModalLabel">create new post</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <div class="mb-3">
+                                            <label for="exampleFormControlTextarea1" class="form-label">caption</label>
+
+                                            <!-- iconos de camara y ubicacion-->
+                                            <textarea class="form-control" id="exampleFormControlTextarea1"
+                                                placeholder="add the caption of your post here" rows="3"></textarea>
+                                            <div class="d-flex gap-2 mt-2">
+                                                <button type="button" class="btn btn-light border">
+                                                    <i class="bi bi-camera-fill"></i>
+                                                </button>
+
+                                                <button type="button" class="btn btn-light border">
+                                                    <i class="bi bi-geo-alt-fill"></i>
+                                                </button>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                            data-bs-dismiss="modal">Close</button>
+                                        <button type="button" class="btn btn-success">Publish</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <!-- ✅ Cambiado "Menu" por la ruedita (Font Awesome) -->
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fa-solid fa-gear"></i>
+                        </a>
+
+                        <!-- ✅ Opcional: dropdown-menu-end para que se abra hacia la derecha -->
+                        <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="#">Profile</a>
+                            <a class="dropdown-item" href="#">Accessibility</a>
+                            <a class="dropdown-item" href="#">Privacy and data</a>
+
+                            <div class="dropdown-divider"></div>
+
+                            <a class="dropdown-item text-danger" href="#">Log out</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- BOTONES DE grid y feed -->
+    <ul class="nav nav-tabs justify-content-center gap-2" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active d-flex justify-content-center align-items-center" id="grid-tab" data-bs-toggle="tab" data-bs-target="#grid-view" type="button"
+                role="tab" aria-controls="grid-view" aria-selected="true"><i class="bi bi-building"></i></button>
+        </li>
+         <li class="nav-item" role="presentation">
+            <button class="nav-link d-flex justify-content-center align-items-center" id="feed-tab" data-bs-toggle="tab" data-bs-target="#feed-view" type="button"
+                role="tab" aria-controls="feed-view" aria-selected="false"><i class="bi bi-file-post-fill"></i></button>
+        </li>
+
+    </ul>
+    <div class="tab-content" id="myTabContent">
+
+        <!--Grid-->
+        <div class="tab-pane fade show active" id="grid-view" role="tabpanel" aria-labelledby="grid-tab" tabindex="0">
+            <div class="container">
+                <div class="row g-2">
+                    <div class="col-4">
+                        <img class="img-fluid w-100"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/a0a0f1b3f1e20e06191fdd02637289419a72d13e895152fa2d4cb9296f3fbc08.jpg">
+
+                    </div>
+
+                    <div class="col-4">
+                        <img class="img-fluid w-100"
+                            src="https://www.movistarplus.es/recorte/n/caratula5/F4355944?od[]=Z1V:HBOMAX_V">
+
+                    </div>
+
+
+                    <div class="col-4">
+                        <img class="img-fluid w-100"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/5abd8217a74c31735cf5f5532f3614324d5ff9aa13d858b2a00bf875e8e94be6.jpg">
+
+
+                    </div>
+                    <div class="col-4">
+                        <img class="img-fluid w-100"
+                            src="https://play-lh.googleusercontent.com/AyngOT-GGinklfglXHp0L7c-0xHxI-YdwYVKxqamAVmkVGJ1zDrRpfGn-PMOYugxw8LmDFL-FW08zOmikFfT">
+
+                    </div>
+                    <div class="col-4">
+                        <img class="img-fluid w-100" src="https://www.movistarplus.es/recorte/n/galeria/F4328724">
+
+                    </div>
+                    <div class="col-4">
+                        <img class="img-fluid w-100"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/0cdc1db866e5c78488ebbc51286feccefbd020cec01f069109218845ce9452e2.jpg">
+
+                    </div>
+                    <div class="col-4">
+                        <img class="img-fluid w-100"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/d41d911189bb4b7ce08ce980e2ea187dbfca3e600d42a860f191345ddcc1efef.jpg">
+
+                    </div>
+                    <div class="col-4">
+                        <img class="img-fluid w-100"
+                            src="https://www.aceprensa.com/wp-content/uploads/2011/07/12445-0.jpg">
+
+                    </div>
+                    <div class="col-4">
+                        <img class="img-fluid w-100" src="https://i.blogs.es/9a69fd/hp-regreso-hogwarts/840_560.jpeg">
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!--Feed-->
+
+        <div class="tab-pane fade" id="feed-view" role="tabpanel" aria-labelledby="feed-tab" tabindex="0">
+
+            <div class="container mt-3"> <!-- aquí van las cards -->
+              
+                <!-- card1-->
+              
+                <div class="card mb-4">
+
+
+                    <div class="card-header d-flex align-items-center">
+                        <h3 class="me-auto"> Harry Potter y la piedra filosofal </h3>
+                        <span>08/26</span>
+                    </div>
+
+                    <img class="img-fluid w-100"
+                        src="https://m.media-amazon.com/images/S/pv-target-images/a0a0f1b3f1e20e06191fdd02637289419a72d13e895152fa2d4cb9296f3fbc08.jpg" />
+
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>204 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on November 16, 2001</p>
+                    </div>
+                </div>
+
+
+
+                <!--card2-->
+                <div class="card mb-4">
+
+
+                    <div class="card-header d-flex align-items-center">
+                        <h3 class="me-auto"> Harry Potter y la cámara secreta</h3>
+                        <span>08/26</span>
+                    </div>
+
+                    <img class="img-fluid w-100"
+                        src="https://www.movistarplus.es/recorte/n/caratula5/F4355944?od%5B%5D=Z1V:HBOMAX_Vg" />
+
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>204 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on November 15, 2002</p>
+                    </div>
+                </div>
+
+                <!--CARD 3-->
+                <div class="card mb-4">
+
+
+                    <div class="card-header d-flex align-items-center">
+                        <h3 class="me-auto"> Harry Potter y el prisionero de Azkaban </h3>
+                        <span>08/26</span>
+                    </div>
+
+                    <img class="img-fluid w-100"
+                        src="https://m.media-amazon.com/images/S/pv-target-images/5abd8217a74c31735cf5f5532f3614324d5ff9aa13d858b2a00bf875e8e94be6.jpg" />
+
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on June 04, 2004</p>
+                    </div>
+                </div>
+                <!--CARD 4-->
+                <div class="card mb-4">
+
+
+                    <div class="card-header d-flex align-items-center">
+                        <h3 class="me-auto"> Harry Potter y el cáliz de fuego </h3>
+                        <span>08/26</span>
+                    </div>
+
+                    <img class="img-fluid w-100"
+                        src="https://play-lh.googleusercontent.com/AyngOT-GGinklfglXHp0L7c-0xHxI-YdwYVKxqamAVmkVGJ1zDrRpfGn-PMOYugxw8LmDFL-FW08zOmikFfT" />
+
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on November 18, 2005</p>
+                    </div>
+                </div>
+                <!---CARD 5-->
+                <div class="card mb-4">
+
+
+                    <div class="card-header d-flex align-items-center">
+                        <h3 class="me-auto"> Harry Potter y la Orden del Fénix </h3>
+                        <span>08/26</span>
+                    </div>
+
+                    <img class="img-fluid w-100" src="https://www.movistarplus.es/recorte/n/galeria/F4328724" />
+
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on July 11, 2007</p>
+                    </div>
+                </div>
+                <!---CARD 6-->
+                <div class="card mb-4">
+
+
+                    <div class="card-header d-flex align-items-center">
+                        <h3 class="me-auto"> Harry Potter y el misterio del príncipe </h3>
+                        <span>08/26</span>
+                    </div>
+
+                    <img class="img-fluid w-100"
+                        src="https://m.media-amazon.com/images/S/pv-target-images/0cdc1db866e5c78488ebbc51286feccefbd020cec01f069109218845ce9452e2.jpg" />
+
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on July 15, 2009</p>
+                    </div>
+                </div>
+                <!---CARD 7-->
+                <div class="card-header d-flex align-items-center">
+                    <h3 class="me-auto"> Harry Potter y las reliquias de la Muerte: parte 1 </h3>
+                    <span>08/26</span>
+                </div>
+
+                <img class="img-fluid w-100"
+                    src="https://m.media-amazon.com/images/S/pv-target-images/d41d911189bb4b7ce08ce980e2ea187dbfca3e600d42a860f191345ddcc1efef.jpg" />
+
+                <div class="card-body">
+                    <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                    <p class="card-text me-auto">Premiere on November 19, 2010</p>
+                </div>
+            </div>
+            <!---CARD 8-->
+            <div class="card-header d-flex align-items-center">
+                <h3 class="me-auto"> Harry Potter y las reliquias de la Muerte: parte 2</h3>
+                <span>08/26</span>
+            </div>
+
+            <img class="img-fluid w-100" src="https://www.aceprensa.com/wp-content/uploads/2011/07/12445-0.jpg" />
+
+            <div class="card-body">
+                <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                <p class="card-text me-auto">Premiere on July 15, 2011</p>
+            </div>
+        </div>
+        <!---CARD 9-->
+        <div class="card-header d-flex align-items-center">
+            <h3 class="me-auto"> Harry Potter: Regreso a Hogwarts (Documental) </h3>
+            <span>08/26</span>
+        </div>
+
+        <img class="img-fluid w-100" src="https://i.blogs.es/9a69fd/hp-regreso-hogwarts/840_560.jpeg" />
+
+        <div class="card-body">
+            <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+            <p class="card-text me-auto">Premiere on Junary 01, 2022</p>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ✅ Bootstrap 5 necesita bundle para dropdown/collapse (incluye Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
