@@ -11,8 +11,8 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
     <title>Instagram</title>
 </head>
 
@@ -22,7 +22,7 @@
         <div class="container">
             <a class="navbar-brand d-flex align-items-center gap-1" href="#">
                 <i class="fa-brands fa-instagram"></i>
-                <span>Instagram</span>
+                <span class="fs-5 fw-semibold">Instagram</span>
             </a>
 
             <!-- ✅ Bootstrap 5 usa data-bs-toggle y data-bs-target (NO data-toggle/data-target) -->
@@ -82,7 +82,7 @@
                     </li>
 
                     <li class="nav-item dropdown">
-                        <!-- ✅ Cambiado "Menu" por la ruedita (Font Awesome) -->
+                        <!-- boton configuracion-->
                         <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
                             data-bs-toggle="dropdown" aria-expanded="false">
                             <i class="fa-solid fa-gear"></i>
@@ -106,12 +106,14 @@
     <!-- BOTONES DE grid y feed -->
     <ul class="nav nav-tabs justify-content-center gap-2" id="myTab" role="tablist">
         <li class="nav-item" role="presentation">
-            <button class="nav-link active d-flex justify-content-center align-items-center" id="grid-tab" data-bs-toggle="tab" data-bs-target="#grid-view" type="button"
-                role="tab" aria-controls="grid-view" aria-selected="true"><i class="bi bi-building"></i></button>
+            <button class="nav-link active d-flex justify-content-center align-items-center" id="grid-tab"
+                data-bs-toggle="tab" data-bs-target="#grid-view" type="button" role="tab" aria-controls="grid-view"
+                aria-selected="true"><i class="bi bi-building"></i></button>
         </li>
-         <li class="nav-item" role="presentation">
-            <button class="nav-link d-flex justify-content-center align-items-center" id="feed-tab" data-bs-toggle="tab" data-bs-target="#feed-view" type="button"
-                role="tab" aria-controls="feed-view" aria-selected="false"><i class="bi bi-file-post-fill"></i></button>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link d-flex justify-content-center align-items-center" id="feed-tab" data-bs-toggle="tab"
+                data-bs-target="#feed-view" type="button" role="tab" aria-controls="feed-view" aria-selected="false"><i
+                    class="bi bi-file-post-fill"></i></button>
         </li>
 
     </ul>
@@ -119,54 +121,68 @@
 
         <!--Grid-->
         <div class="tab-pane fade show active" id="grid-view" role="tabpanel" aria-labelledby="grid-tab" tabindex="0">
-            <div class="container">
-                <div class="row g-2">
+            <div id="todas-las-img" class="container">
+                <div class="row g-1">
+                    <!---img 1 grid-->
                     <div class="col-4">
-                        <img class="img-fluid w-100"
-                            src="https://m.media-amazon.com/images/S/pv-target-images/a0a0f1b3f1e20e06191fdd02637289419a72d13e895152fa2d4cb9296f3fbc08.jpg">
-
+                        <div class="grid-img-box">
+                            <img
+                                src="https://play-lh.googleusercontent.com/AX7s9Y3EyhUCRwp_OUymBZhno9CFNl_h9KfLj64bHzQ1wBT-1HbI27ovhkL9RFsq0RRX52vAs7oALlLf8RU">
+                        </div>
+                    </div>
+                    <!--img 2 grid-->
+                    <div class="col-4">
+                        <div class="grid-img-box">
+                            <img class="img-fluid"
+                                src="https://www.movistarplus.es/recorte/n/caratula5/F4355944?od[]=Z1V:HBOMAX_V">
+                        </div>
                     </div>
 
+                    <!--img 3 grid-->
                     <div class="col-4">
-                        <img class="img-fluid w-100"
-                            src="https://www.movistarplus.es/recorte/n/caratula5/F4355944?od[]=Z1V:HBOMAX_V">
-
+                        <div class="grid-img-box">
+                            <img class="img-fluid"
+                                src="https://m.media-amazon.com/images/S/pv-target-images/5abd8217a74c31735cf5f5532f3614324d5ff9aa13d858b2a00bf875e8e94be6.jpg">
+                        </div>
                     </div>
-
-
+                    <!--img 4 grid-->
                     <div class="col-4">
-                        <img class="img-fluid w-100"
-                            src="https://m.media-amazon.com/images/S/pv-target-images/5abd8217a74c31735cf5f5532f3614324d5ff9aa13d858b2a00bf875e8e94be6.jpg">
-
-
+                        <div class="grid-img-box">
+                            <img class="img-fluid"
+                                src="https://play-lh.googleusercontent.com/AyngOT-GGinklfglXHp0L7c-0xHxI-YdwYVKxqamAVmkVGJ1zDrRpfGn-PMOYugxw8LmDFL-FW08zOmikFfT">
+                        </div>
                     </div>
+                    <!--img 5 grid-->
                     <div class="col-4">
-                        <img class="img-fluid w-100"
-                            src="https://play-lh.googleusercontent.com/AyngOT-GGinklfglXHp0L7c-0xHxI-YdwYVKxqamAVmkVGJ1zDrRpfGn-PMOYugxw8LmDFL-FW08zOmikFfT">
-
+                        <div class="grid-img-box">
+                            <img src="https://www.movistarplus.es/recorte/n/galeria/F4328724">
+                        </div>
                     </div>
+                    <!--img 6 grid-->
                     <div class="col-4">
-                        <img class="img-fluid w-100" src="https://www.movistarplus.es/recorte/n/galeria/F4328724">
-
+                        <div class="grid-img-box">
+                            <img
+                                src="https://m.media-amazon.com/images/S/pv-target-images/0cdc1db866e5c78488ebbc51286feccefbd020cec01f069109218845ce9452e2.jpg">
+                        </div>
                     </div>
+                    <!--img 7 grid-->
                     <div class="col-4">
-                        <img class="img-fluid w-100"
-                            src="https://m.media-amazon.com/images/S/pv-target-images/0cdc1db866e5c78488ebbc51286feccefbd020cec01f069109218845ce9452e2.jpg">
-
+                        <div class="grid-img-box">
+                            <img class="img-fluid"
+                                src="https://m.media-amazon.com/images/S/pv-target-images/d41d911189bb4b7ce08ce980e2ea187dbfca3e600d42a860f191345ddcc1efef.jpg">
+                        </div>
                     </div>
+                    <!--img 8 grid-->
                     <div class="col-4">
-                        <img class="img-fluid w-100"
-                            src="https://m.media-amazon.com/images/S/pv-target-images/d41d911189bb4b7ce08ce980e2ea187dbfca3e600d42a860f191345ddcc1efef.jpg">
-
+                        <div class="grid-img-box">
+                            <img src="https://www.aceprensa.com/wp-content/uploads/2011/07/12445-0.jpg">
+                        </div>
                     </div>
+                    <!---img 9 grid-->
                     <div class="col-4">
-                        <img class="img-fluid w-100"
-                            src="https://www.aceprensa.com/wp-content/uploads/2011/07/12445-0.jpg">
-
-                    </div>
-                    <div class="col-4">
-                        <img class="img-fluid w-100" src="https://i.blogs.es/9a69fd/hp-regreso-hogwarts/840_560.jpeg">
-
+                        <div class="grid-img-box">
+                            <img src="https://i.blogs.es/9a69fd/hp-regreso-hogwarts/840_560.jpeg">
+                        </div>
                     </div>
                 </div>
 
@@ -177,9 +193,9 @@
         <div class="tab-pane fade" id="feed-view" role="tabpanel" aria-labelledby="feed-tab" tabindex="0">
 
             <div class="container mt-3"> <!-- aquí van las cards -->
-              
+
                 <!-- card1-->
-              
+
                 <div class="card mb-4">
 
 
@@ -187,10 +203,10 @@
                         <h3 class="me-auto"> Harry Potter y la piedra filosofal </h3>
                         <span>08/26</span>
                     </div>
-
-                    <img class="img-fluid w-100"
-                        src="https://m.media-amazon.com/images/S/pv-target-images/a0a0f1b3f1e20e06191fdd02637289419a72d13e895152fa2d4cb9296f3fbc08.jpg" />
-
+                    <div class="feed-img">
+                        <img class="img-fluid w-100"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/a0a0f1b3f1e20e06191fdd02637289419a72d13e895152fa2d4cb9296f3fbc08.jpg" />
+                    </div>
                     <div class="card-body">
                         <h5 class="card-title me-auto"><strong>204 Likes</strong></h5>
                         <p class="card-text me-auto">Premiere on November 16, 2001</p>
@@ -207,10 +223,10 @@
                         <h3 class="me-auto"> Harry Potter y la cámara secreta</h3>
                         <span>08/26</span>
                     </div>
-
-                    <img class="img-fluid w-100"
-                        src="https://www.movistarplus.es/recorte/n/caratula5/F4355944?od%5B%5D=Z1V:HBOMAX_Vg" />
-
+                    <div class="feed-img">
+                        <img class="img-fluid w-100"
+                            src="https://www.movistarplus.es/recorte/n/caratula5/F4355944?od%5B%5D=Z1V:HBOMAX_Vg" />
+                    </div>
                     <div class="card-body">
                         <h5 class="card-title me-auto"><strong>204 Likes</strong></h5>
                         <p class="card-text me-auto">Premiere on November 15, 2002</p>
@@ -222,13 +238,13 @@
 
 
                     <div class="card-header d-flex align-items-center">
-                        <h3 class="me-auto"> Harry Potter y el prisionero de Azkaban </h3>
+                        <h4 class="me-auto"> Harry Potter y el prisionero de Azkaban </h4>
                         <span>08/26</span>
                     </div>
-
-                    <img class="img-fluid w-100"
-                        src="https://m.media-amazon.com/images/S/pv-target-images/5abd8217a74c31735cf5f5532f3614324d5ff9aa13d858b2a00bf875e8e94be6.jpg" />
-
+                    <div class="feed-img">
+                        <img class="img-fluid w-100"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/5abd8217a74c31735cf5f5532f3614324d5ff9aa13d858b2a00bf875e8e94be6.jpg" />
+                    </div>
                     <div class="card-body">
                         <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
                         <p class="card-text me-auto">Premiere on June 04, 2004</p>
@@ -242,10 +258,10 @@
                         <h3 class="me-auto"> Harry Potter y el cáliz de fuego </h3>
                         <span>08/26</span>
                     </div>
-
-                    <img class="img-fluid w-100"
-                        src="https://play-lh.googleusercontent.com/AyngOT-GGinklfglXHp0L7c-0xHxI-YdwYVKxqamAVmkVGJ1zDrRpfGn-PMOYugxw8LmDFL-FW08zOmikFfT" />
-
+                    <div class="feed-img">
+                        <img class="img-fluid w-100"
+                            src="https://play-lh.googleusercontent.com/AyngOT-GGinklfglXHp0L7c-0xHxI-YdwYVKxqamAVmkVGJ1zDrRpfGn-PMOYugxw8LmDFL-FW08zOmikFfT" />
+                    </div>
                     <div class="card-body">
                         <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
                         <p class="card-text me-auto">Premiere on November 18, 2005</p>
@@ -256,12 +272,12 @@
 
 
                     <div class="card-header d-flex align-items-center">
-                        <h3 class="me-auto"> Harry Potter y la Orden del Fénix </h3>
+                        <h4 class="me-auto"> Harry Potter y la Orden del Fénix </h4>
                         <span>08/26</span>
                     </div>
-
-                    <img class="img-fluid w-100" src="https://www.movistarplus.es/recorte/n/galeria/F4328724" />
-
+                    <div class="feed-img">
+                        <img class="img-fluid w-100" src="https://www.movistarplus.es/recorte/n/galeria/F4328724" />
+                    </div>
                     <div class="card-body">
                         <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
                         <p class="card-text me-auto">Premiere on July 11, 2007</p>
@@ -272,63 +288,67 @@
 
 
                     <div class="card-header d-flex align-items-center">
-                        <h3 class="me-auto"> Harry Potter y el misterio del príncipe </h3>
+                        <h4 class="me-auto"> Harry Potter y el misterio del príncipe </h4>
                         <span>08/26</span>
                     </div>
-
-                    <img class="img-fluid w-100"
-                        src="https://m.media-amazon.com/images/S/pv-target-images/0cdc1db866e5c78488ebbc51286feccefbd020cec01f069109218845ce9452e2.jpg" />
-
+                    <div class="feed-img">
+                        <img class="img-fluid w-100"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/0cdc1db866e5c78488ebbc51286feccefbd020cec01f069109218845ce9452e2.jpg" />
+                    </div>
                     <div class="card-body">
                         <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
                         <p class="card-text me-auto">Premiere on July 15, 2009</p>
                     </div>
                 </div>
                 <!---CARD 7-->
-                <div class="card-header d-flex align-items-center">
-                    <h3 class="me-auto"> Harry Potter y las reliquias de la Muerte: parte 1 </h3>
-                    <span>08/26</span>
+                <div class="card mb-4">
+                    <div class="card-header d-flex align-items-center">
+                        <h4 class="me-auto"> Harry Potter y las reliquias de la Muerte: parte 1 </h4>
+                        <span>08/26</span>
+                    </div>
+                    <div class="feed-img">
+                        <img class="img-fluid w-100"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/d41d911189bb4b7ce08ce980e2ea187dbfca3e600d42a860f191345ddcc1efef.jpg" />
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on November 19, 2010</p>
+                    </div>
                 </div>
-
-                <img class="img-fluid w-100"
-                    src="https://m.media-amazon.com/images/S/pv-target-images/d41d911189bb4b7ce08ce980e2ea187dbfca3e600d42a860f191345ddcc1efef.jpg" />
-
-                <div class="card-body">
-                    <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
-                    <p class="card-text me-auto">Premiere on November 19, 2010</p>
+                <!---CARD 8-->
+                <div class="card mb-4">
+                    <div class="card-header d-flex align-items-center">
+                        <h4 class="me-auto"> Harry Potter y las reliquias de la Muerte: parte 2</h4>
+                        <span>08/26</span>
+                    </div>
+                    <div class="feed-img">
+                        <img class="img-fluid w-100"
+                            src="https://www.aceprensa.com/wp-content/uploads/2011/07/12445-0.jpg" />
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on July 15, 2011</p>
+                    </div>
+                </div>
+                <!---CARD 9-->
+                <div class="card mb-4">
+                    <div class="card-header d-flex align-items-center">
+                        <h4 class="me-auto"> Harry Potter: Regreso a Hogwarts (Documental) </h4>
+                        <span>08/26</span>
+                    </div>
+                    <div class="feed-img">
+                        <img class="img-fluid w-100" src="https://i.blogs.es/9a69fd/hp-regreso-hogwarts/840_560.jpeg" />
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
+                        <p class="card-text me-auto">Premiere on January 01, 2022</p>
+                    </div>
                 </div>
             </div>
-            <!---CARD 8-->
-            <div class="card-header d-flex align-items-center">
-                <h3 class="me-auto"> Harry Potter y las reliquias de la Muerte: parte 2</h3>
-                <span>08/26</span>
-            </div>
-
-            <img class="img-fluid w-100" src="https://www.aceprensa.com/wp-content/uploads/2011/07/12445-0.jpg" />
-
-            <div class="card-body">
-                <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
-                <p class="card-text me-auto">Premiere on July 15, 2011</p>
-            </div>
-        </div>
-        <!---CARD 9-->
-        <div class="card-header d-flex align-items-center">
-            <h3 class="me-auto"> Harry Potter: Regreso a Hogwarts (Documental) </h3>
-            <span>08/26</span>
-        </div>
-
-        <img class="img-fluid w-100" src="https://i.blogs.es/9a69fd/hp-regreso-hogwarts/840_560.jpeg" />
-
-        <div class="card-body">
-            <h5 class="card-title me-auto"><strong>1445 Likes</strong></h5>
-            <p class="card-text me-auto">Premiere on Junary 01, 2022</p>
-        </div>
-    </div>
-    </div>
 
 
-    <!-- ✅ Bootstrap 5 necesita bundle para dropdown/collapse (incluye Popper) -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+            <!-- ✅ Bootstrap 5 necesita bundle para dropdown/collapse (incluye Popper) -->
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>

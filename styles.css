@@ -1,0 +1,48 @@
+.grid-img-box {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+
+
+.grid-img-box img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover
+  display: block;
+  padding: 2px;
+  margin: 2px;
+}
+
+#grid-view .container {
+  padding: 4px;
+  max-width: 85%;
+}
+
+#feed-view .container {
+  width: 650px;
+  height: 400px;
+}
+
+.feed-img img {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.card-body {
+  margin-left: 4px;
+  padding: 4px;
+  padding-left: 4px;
+  margin-bottom: 5px;
+}
+
+.card-text {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+.card-header {
+  background-color: white;
+}
