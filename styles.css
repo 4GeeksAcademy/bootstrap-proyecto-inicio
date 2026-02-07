@@ -8,33 +8,33 @@
 
 .grid-img-box img {
   width: 100%;
-  height: 400px;
-  object-fit: cover
+  height: 183px;
+  object-fit:fill;
   display: block;
-  padding: 2px;
-  margin: 2px;
 }
 
 #grid-view .container {
+  max-width: 50%;
   padding: 4px;
-  max-width: 85%;
+
 }
 
 #feed-view .container {
-  width: 650px;
-  height: 400px;
+  max-width: 650px;
+    margin: 0 auto;
+
 }
 
 .feed-img img {
   width: 100%;
-  height: 400px;
-  overflow: hidden;
+   height: clamp(200px, 40vw, 360px);
+ object-fit: fill;
+ display: block;
 }
 
 .card-body {
   margin-left: 4px;
   padding: 4px;
-  padding-left: 4px;
   margin-bottom: 5px;
 }
 
